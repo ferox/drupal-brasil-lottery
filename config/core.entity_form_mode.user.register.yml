@@ -1,0 +1,13 @@
+uuid: 2e4f54f3-b0e7-4d3c-bbc1-689d3a5a7d5a
+langcode: en
+status: true
+dependencies:
+  module:
+    - user
+_core:
+  default_config_hash: 1TFiplNN7Wmj_DtVLLLP-NLPYpZJdAswKY-vTrYgFyo
+id: user.register
+label: Register
+description: null
+targetEntityType: user
+cache: true

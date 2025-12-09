@@ -1,0 +1,13 @@
+uuid: eb557a0d-044e-48f4-b6f2-fd312669cbfa
+langcode: en
+status: true
+dependencies:
+  module:
+    - db_prize
+_core:
+  default_config_hash: VJKf6H5xjyGZAdD-duOGvnotqzgEJvIslyAT9XXqgNM
+id: prize_save_action
+label: 'Save prizes'
+type: prize
+plugin: 'entity:save_action:prize'
+configuration: {  }

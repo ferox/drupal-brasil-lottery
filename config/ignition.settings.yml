@@ -1,0 +1,7 @@
+_core:
+  default_config_hash: FLDdtXf8bQJ0ID3MGa6Ie3eMtCxcGqyCk49QjLcA0Ag
+enabled: true
+dark_mode: false
+store_settings_file: true
+open_ai: false
+open_ai_key: null

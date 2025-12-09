@@ -1,0 +1,13 @@
+name: drupal-brasil
+recipe: pantheon
+config:
+  framework: drupal8
+  site: drupal-brasil
+  id: b4620e1e-a7da-4731-b00e-41cffc2dafbf
+  xdebug: true
+  config:
+    php: lando-scripts/php.ini
+
+services:
+  database:
+    type: mariadb:10.11

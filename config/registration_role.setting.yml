@@ -1,0 +1,5 @@
+_core:
+  default_config_hash: o1wWkhSOJotsHFgvzESaUOiTWhLak62cKBDyEtewAIM
+role_to_select:
+  lottery_subscription: lottery_subscription
+registration_mode: user

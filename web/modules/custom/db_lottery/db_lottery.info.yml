@@ -1,0 +1,7 @@
+name: 'Drupal Brasil Lottery'
+type: module
+description: 'Drupal Brasil Lottery'
+package: Drupal Brasil
+core_version_requirement: ^10 || ^11
+dependencies:
+  - db_prize:db_prize

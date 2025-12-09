@@ -28,7 +28,7 @@ include __DIR__ . "/settings.pantheon.php";
 /**
  * If there is a local settings file, then include it
  */
-$local_settings = __DIR__ . "/settings.local.php";
+$local_settings = __DIR__ . "/lando.settings.php";
 if (file_exists($local_settings)) {
   include $local_settings;
 }

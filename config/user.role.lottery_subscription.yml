@@ -1,0 +1,14 @@
+uuid: 1ae50203-d065-4fee-ba7c-f2824c031fc1
+langcode: en
+status: true
+dependencies:
+  module:
+    - db_lottery_subscription
+    - system
+id: lottery_subscription
+label: 'Lottery Subscription'
+weight: 4
+is_admin: false
+permissions:
+  - 'access administration pages'
+  - 'register lottery_subscription'

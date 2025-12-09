@@ -1,0 +1,5 @@
+name: 'Drupal Brasil Prize'
+type: module
+description: 'Drupal Brasil Prize'
+package: Drupal Brasil
+core_version_requirement: ^10 || ^11

@@ -1,0 +1,13 @@
+uuid: 2d8f1f47-56a2-4a06-bb1b-6e8aeeb0fbac
+langcode: en
+status: true
+dependencies:
+  module:
+    - db_lottery
+_core:
+  default_config_hash: 9pr6RJkjUwsCQD2ZEe4GrIwu7_O3mw6ptig5nf_1rX0
+id: lottery_save_action
+label: 'Save lotteries'
+type: lottery
+plugin: 'entity:save_action:lottery'
+configuration: {  }

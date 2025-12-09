@@ -1,0 +1,5 @@
+name: 'Drupal Brasil General Hooks'
+type: module
+description: 'Drupal Brasil General Hooks'
+package: Drupal Brasil
+core_version_requirement: ^10 || ^11

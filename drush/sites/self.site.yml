@@ -1,0 +1,3 @@
+lando:
+  root: "${LANDO_MOUNT}"
+  uri: "http://drupal-brasil.lndo.site"

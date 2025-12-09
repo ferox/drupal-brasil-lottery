@@ -1,0 +1,15 @@
+_core:
+  default_config_hash: ijfbzDTN4CbE7Sr-6ubWzy_t1vH4OtU1doNCLssVz-4
+langcode: en
+uuid: a3543c69-63d5-4f9e-95c8-72ce44be2338
+name: 'Drupal Brasil'
+mail: webmaster@dev-drupal-brasil.pantheonsite.io
+slogan: ''
+page:
+  403: ''
+  404: ''
+  front: /admin/lottery-subscription/register
+admin_compact_mode: false
+weight_select_max: 100
+default_langcode: en
+mail_notification: ''

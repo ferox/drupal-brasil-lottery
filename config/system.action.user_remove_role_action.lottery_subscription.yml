@@ -1,0 +1,14 @@
+uuid: d16959a1-755c-4015-8b80-e91469ff84b0
+langcode: en
+status: true
+dependencies:
+  config:
+    - user.role.lottery_subscription
+  module:
+    - user
+id: user_remove_role_action.lottery_subscription
+label: 'Remove the Lottery Subscription role from the selected user(s)'
+type: user
+plugin: user_remove_role_action
+configuration:
+  rid: lottery_subscription
